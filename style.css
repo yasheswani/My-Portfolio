@@ -2553,3 +2553,197 @@ a.contact-card:hover {
         animation: none !important;
     }
 }
+
+/* ---------- Salesforce Trailhead Achievement Highlight ---------- */
+.trailhead-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    margin-bottom: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.trailhead-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.trailhead-identity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.trailhead-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: var(--radius-md);
+    background-color: var(--accent-soft);
+    border: 1px solid var(--border-accent);
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.trailhead-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 2px;
+}
+
+.trailhead-identity h3 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.2;
+}
+
+.trailhead-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text);
+    background-color: var(--accent);
+    padding: 8px 15px;
+    border-radius: var(--radius-full);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    transition: transform 0.2s var(--ease), box-shadow 0.2s ease;
+}
+
+.trailhead-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--accent-glow);
+}
+
+.trailhead-summary {
+    color: var(--text-muted);
+    font-size: 0.96rem;
+    max-width: 780px;
+}
+
+.trailhead-body {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 28px;
+    align-items: center;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.trailhead-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.trailhead-stat {
+    background-color: var(--midnight);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px 12px;
+    text-align: center;
+}
+
+.trailhead-stat-value {
+    display: block;
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+}
+
+.trailhead-stat-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.trailhead-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.trailhead-progress-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+.trailhead-progress-meta {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--accent);
+}
+
+.trailhead-bar-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.trailhead-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.trailhead-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--midnight);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.trailhead-bar span {
+    display: block;
+    height: 100%;
+    background-color: var(--accent);
+    border-radius: var(--radius-full);
+}
+
+@media (max-width: 900px) {
+    .trailhead-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .trailhead-card {
+        padding: 22px;
+    }
+    .trailhead-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+    .trailhead-stat-value {
+        font-size: 1.25rem;
+    }
+}
